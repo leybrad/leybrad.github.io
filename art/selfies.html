@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Paintings, photographs, and visual projects by Bradley Arnold.">
+    <title>Selfies | Bradley Arnold</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        body { margin: 0; background: #f8f6ef; color: #303532; font: 1rem/1.6 system-ui, sans-serif; }
+        .gallery-draft { box-sizing: border-box; max-width: 65rem; margin: auto; padding: 1.25rem; }
+        .gallery-draft section { margin-block: 2rem; }
+        .gallery-draft h2 { color: #223d4b; font-family: Georgia, serif; }
+        .draft-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); max-width: 55rem; gap: 1rem; margin: 1rem auto; }
+        .draft-grid figure { min-width: 0; margin: 0; padding: .75rem; background: #fffdf8; border: 1px solid #deded4; border-radius: .4rem; text-align: center; }
+        .draft-grid img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(16rem, 46vh); margin-inline: auto; }
+        .draft-grid figcaption { margin-top: .55rem; }
+        .gallery-draft .book-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+        .gallery-draft .library-button-outline { display: inline-block; padding: .35em .7em; border: 1px solid #46665b; color: #36594e; }
+        .gallery-draft a:focus-visible { outline: 2px solid #36594e; outline-offset: 3px; }
+    </style>
+</head>
+<body>
+<header>
+    <div class="site-heading">
+        <h1>Bradley Arnold</h1>
+        <p>An Ongoing Conversation About Being Human</p>
+    </div>
+    <nav aria-label="Primary navigation">
+        <a href="../index.html">Home</a>
+        <a href="../books.html">Books</a>
+        <a href="../recovery.html">Recovery &amp; Living</a>
+        <a href="../essays.html">Stories &amp; Essays</a>
+        <a href="../gallery.html" class="active">Art &amp; Photography</a>
+        <a href="../about.html">About</a>
+    </nav>
+</header>
+<main class="book-library gallery-draft">
+    <section class="library-section">
+        <p><a href="../gallery.html">Back to Art &amp; Photography</a></p>
+        <h2>Selfies</h2>
+        <p>Self-portraits from my travels and from close to home, including a few faces I wouldn’t make for a formal portrait.</p>
+        <div class="draft-grid">
+            <figure><a href="../art-gallery-images/among-the-leaves.jpg"><img src="../art-gallery-images/among-the-leaves.jpg" alt="Bradley Arnold smiling among fallen leaves" loading="lazy"></a><figcaption>Among the Leaves · Whetstone Park</figcaption></figure>
+            <figure><a href="../art-gallery-images/whetstone-funny-face.jpg"><img src="../art-gallery-images/whetstone-funny-face.jpg" alt="Bradley making a playful face under autumn trees" loading="lazy"></a><figcaption>A Funny Face at Whetstone</figcaption></figure>
+        </div>
+        <p><a href="mailto:info@bradleyarnold.info?subject=Gallery%3A%20Selfies">Send me a note about this collection</a>.</p>
+    </section>
+    <section class="library-section">
+        <h2>Continue Exploring</h2>
+        <p>In <em>Through the Prism</em>, I explore some of the same questions in stories, poems, and essays.</p>
+        <div class="book-actions">
+            <a class="library-button-outline" href="../books/through-the-prism.html">Explore Through the Prism</a>
+            <a class="library-button-outline" href="../books.html">Shop the Books</a>
+        </div>
+    </section>
+</main>
+<footer><p>&copy; 2026 Bradley Arnold</p></footer>
+</body>
+</html>

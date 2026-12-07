@@ -25,6 +25,7 @@
 <main class="book-library">
     <section class="library-intro">
         <h2>Stories &amp; Essays</h2>
+        <p><a href="#discussion">Join the Conversation <hyvor-talk-comment-count page-id="stories-and-essays"></hyvor-talk-comment-count></a></p>
         <p class="library-subtitle">The pleasure of wondering where an idea might lead.</p>
         <p>For much of my life, writing has been one of my favorite ways of exploring my relationship with the world.</p>
         <p>Sometimes I begin with a question. Sometimes with a character, an observation, a conversation, or an idea that seems sufficiently ridiculous to be worth exploring.</p>
@@ -138,7 +139,20 @@
             <a class="library-button-outline" href="books.html">Shop the Books</a>
         </div>
     </section>
+    <section id="discussion" class="library-section" aria-labelledby="discussion-heading">
+        <h2 id="discussion-heading">Join the Conversation</h2>
+        <p>Is there a question you’ve been asking since you were young?</p>
+        <p>Replies here are public. Please share only what you’re comfortable having others read.</p>
+        <hyvor-talk-comments
+            website-id="16974"
+            page-id="stories-and-essays"
+            page-title="Stories &amp; Essays"
+            loading="lazy"
+        ></hyvor-talk-comments>
+    </section>
 </main>
+<script async type="module" src="https://talk.hyvor.com/embed/embed.js"></script>
+<script type="module" src="https://talk.hyvor.com/embed/comment-counts.js"
+        onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>
-

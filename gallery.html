@@ -39,6 +39,7 @@
 <main class="book-library gallery-draft">
     <section class="library-intro">
         <h2>Art &amp; Photography</h2>
+        <p><a href="#discussion">Join the Conversation <hyvor-talk-comment-count page-id="art-and-photography"></hyvor-talk-comment-count></a></p>
         <p class="library-subtitle">Stories and poetry in pictures.</p>
         <p>My creativity grows out of my passions, my inner conflicts and turmoil, my recovery, and my search for joy. My travels and the things I experience close to home find their way into my writing, my photographs, my paintings, and the other things I make.</p>
         <p>Sometimes I see a shot, a bit of shading, or a group of lines that looks so magnificent it seems like joy. That’s why I take photos and videos wherever I go. Sometimes what I capture becomes a story or a poem. Sometimes the picture says enough on its own.</p>
@@ -86,7 +87,21 @@
             <a class="library-button-outline" href="books.html">Shop the Books</a>
         </div>
     </section>
+    <section id="discussion" class="library-section" aria-labelledby="discussion-heading">
+        <h2 id="discussion-heading">Join the Conversation</h2>
+        <p>What’s an ordinary sight you wish you’d stopped to photograph?</p>
+        <p>Replies here are public. Please share only what you’re comfortable having others read.</p>
+        <hyvor-talk-comments
+            website-id="16974"
+            page-id="art-and-photography"
+            page-title="Art &amp; Photography"
+            loading="lazy"
+        ></hyvor-talk-comments>
+    </section>
 </main>
 <footer><p>&copy; 2026 Bradley Arnold</p></footer>
+<script async type="module" src="https://talk.hyvor.com/embed/embed.js"></script>
+<script type="module" src="https://talk.hyvor.com/embed/comment-counts.js"
+        onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>

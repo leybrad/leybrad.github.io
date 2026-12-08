@@ -28,6 +28,35 @@
             margin-top: 0.5rem;
             font-size: 0.95rem;
         }
+        .stairs-graphic { position: relative; }
+        .stairs-hit { display: none; }
+        .stairs-graphic.is-interactive .stairs-hit {
+            display: block; position: absolute; top: var(--top); left: var(--left); right: 0; height: 10%;
+            margin: 0; padding: 0; border: 2px solid transparent; background: transparent; border-radius: 0;
+            cursor: pointer; color: #152d3b;
+        }
+        .stairs-graphic.is-interactive .stairs-hit:hover, .stairs-graphic.is-interactive .stairs-hit:focus-visible {
+            background: rgba(255,255,255,.20); border-color: #183b4d; outline: 2px solid #fff; outline-offset: -4px;
+        }
+        .stairs-hit span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+        .stairs-instruction { font-weight: 600; text-align: center; }
+        #stairs-all > summary { cursor: pointer; padding: .75rem 0; color: #17394a; font-weight: bold; }
+        #stair-dialog { box-sizing: border-box; width: min(32rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); overflow: auto;
+            background: #fbfaf6; color: #22323b; border: 1px solid #526d7a; border-radius: .65rem; padding: 1.5rem;
+            box-shadow: 0 10px 36px rgba(0,0,0,.25); }
+        #stair-dialog::backdrop { background: rgba(18,34,44,.55); }
+        #stair-dialog h3 { margin-top: 0; }
+        #stair-dialog h4 { margin: 1.15rem 0 .3rem; }
+        #stair-dialog button { cursor: pointer; font: inherit; }
+        @media (max-width: 850px) {
+            .stairs-graphic.is-interactive { display: flex; flex-direction: column-reverse; gap: 2px; }
+            .stairs-graphic.is-interactive img { display: none !important; }
+            .stairs-graphic.is-interactive .stairs-hit { position: relative; inset: auto; height: auto; min-height: 44px;
+                margin-left: calc(var(--step) * 4%); padding: .5rem .75rem; text-align: left;
+                background: var(--stair-color); font: inherit; font-weight: 700; }
+            .stairs-graphic.is-interactive .stairs-hit:hover, .stairs-graphic.is-interactive .stairs-hit:focus-visible { background: var(--stair-color); }
+            .stairs-hit span { position: static; width: auto; height: auto; clip-path: none; }
+        }
     </style>
 </head>
 
@@ -150,7 +179,7 @@
         <div class="topic-grid">
             <article class="topic-card">
                 <h3>United States</h3>
-                <p>Columbus, Ohio, is where I now teach, write, and make art.</p>
+                <p>Road trips across the United States have helped me rediscover my own country and see it from new perspectives.</p>
                 <figure class="about-photo">
                     <img src="about-images/about-utah.jpg" alt="Sun setting behind a low desert ridge" loading="lazy" decoding="async">
                     <figcaption>Sunset in Utah</figcaption>
@@ -181,7 +210,7 @@
                 <h3>Thailand</h3>
 
                 <p>
-                    In Thailand I learned what it meant to be on my own in a new place. My early months there became the basis for the stories in <em>Boss Mansion</em>.
+                    In Thailand I learned what it meant to be on my own in a new place. My early months there became the basis for my upcoming collection of stories, <em>Boss Mansion</em>.
                 </p>
         <figure class="about-photo">
             <img src="about-images/nongkhai.jpg" alt="Sculptures rising above a garden" loading="lazy" decoding="async">
@@ -194,12 +223,6 @@
 
                 <h3>Sudan</h3>
 
-                <p>
-                    Years of teaching, living,
-                    learning, and encountering
-                    the people and cultures
-                    of Sudan.
-                </p>
                 <figure class="about-photo">
                     <img src="about-images/about-sudan.jpg" alt="A donkey standing beside a cart" loading="lazy" decoding="async">
                     <figcaption>Donkey and cart in Sudan</figcaption>
@@ -209,14 +232,15 @@
 
             <article class="topic-card">
                 <h3>China</h3>
-                <p>Mountain walks in China gave me photographs to return to and eventually pair with haiku.</p>
+                <p>Hiking in the mountains of China was exhilarating and breathtaking. Some of the photographs I took there later found their way into my haiku.</p>
                 <figure class="about-photo">
                     <img src="about-images/about-china.jpg" alt="A mountain ridge framed by pine trees" loading="lazy" decoding="async">
-                    <figcaption>Mountain view in China</figcaption>
+                    <figcaption>Tai Shan, China</figcaption>
                 </figure>
             </article>
             <article class="topic-card">
                 <h3>Qatar</h3>
+                <p>Living in a desert was a different experience altogether.</p>
                 <figure class="about-photo">
                     <img src="about-images/about-qatar.jpg" alt="A camel seen in close-up" loading="lazy" decoding="async">
                     <figcaption>A camel in Qatar</figcaption>
@@ -224,20 +248,15 @@
             </article>
             <article class="topic-card">
                 <h3>India</h3>
-                <p>One moment from my time in India was speaking at ILMUNC in 2013.</p>
                 <figure class="about-photo">
                     <img src="about-images/about-india-04.jpg" alt="A white bird standing among purple flowers" loading="lazy" decoding="async">
-                    <figcaption>Bird among flowers in India</figcaption>
+                    <figcaption>Bird among flowers in Kerala, India</figcaption>
                 </figure>
             </article>
         </div>
 
         <p>
-            Living abroad has often challenged
-            my assumptions about what is
-            familiar, what is normal,
-            and what it means to understand
-            another human being.
+            Living abroad often challenged my assumptions about what is familiar, what is normal, and what it means to understand another human being. I often wondered why people did things the way they did, and would comment that the way we did things in America was much more efficient. They, in turn, often thought my ways of doing things were ridiculous.
         </p>
 
     </section>
@@ -251,7 +270,7 @@
         </p>
 
         <p>
-            For nearly forty years, writing has
+            For over forty years, writing has
             been one of my principal ways of
             exploring ideas, experiences,
             questions, and uncertainties.
@@ -339,7 +358,7 @@
 
         <figure class="about-photo">
             <img src="about-images/about-art-rock.jpg" alt="A cactus with a flower painted on a brightly colored rock" loading="lazy" decoding="async">
-            <figcaption>Painted Rock</figcaption>
+            <figcaption>Painted Rock — one of my first forays into the world of painting.</figcaption>
         </figure>
 
         <div class="book-actions"><a class="library-button-outline" href="gallery.html">Explore Art &amp; Photography</a></div>
@@ -355,9 +374,7 @@
         </p>
 
         <p>
-            Education has been an important
-            part of my life, both as a teacher
-            and as a learner.
+            Except for a two-year stint as a barista, I have been involved in teaching and learning for practically my entire life.
         </p>
 
         <p>
@@ -385,7 +402,7 @@
 
         <figure class="about-photo">
             <img src="about-images/about-educator.jpg" alt="Bradley Arnold seated outdoors wearing sunglasses" loading="lazy" decoding="async">
-            <figcaption>At KICS, February 2016</figcaption>
+            <figcaption>Technology Director at KICS, Khartoum, February 2016</figcaption>
         </figure>
     </section>
 
@@ -393,16 +410,31 @@
         <h2>The Thinker</h2>
         <h3>The Ten Stairs of Critical Thinking</h3>
         <p>I designed the Ten Stairs to give learners concrete actions for working through a question. The first stair is as simple as noticing what’s there. As we climb, we ask more of ourselves: how the pieces fit together, what makes an explanation convincing, and what we might rethink after sharing it with someone else.</p>
+        <p class="stairs-instruction" hidden>Tap or click any colored stair to see what it means and how I put it into practice.</p>
         <figure style="max-width: 58rem; margin: 1.5rem auto; text-align: center;">
+            <div id="stairs-graphic" class="stairs-graphic" role="group" aria-label="Interactive Ten Stairs of Critical Thinking">
             <img src="about-images/critical-thinking-stairs.jpg"
                  alt="Ten ascending stairs labeled Identify, Define, Illustrate, Describe, Narrate, Explain, Analyze, Evaluate, Teach, and Reflect."
                  width="3550" height="1488" loading="lazy" decoding="async"
                  style="display: block; width: 100%; height: auto;">
+                <button type="button" class="stairs-hit" style="--step:0;--left:0%;--top:90%;--stair-color:#f3b7b8" data-stair="0" aria-label="1. Identify" aria-haspopup="dialog"><span>1. Identify</span></button>
+                <button type="button" class="stairs-hit" style="--step:1;--left:9.7%;--top:80%;--stair-color:#f3d6aa" data-stair="1" aria-label="2. Define" aria-haspopup="dialog"><span>2. Define</span></button>
+                <button type="button" class="stairs-hit" style="--step:2;--left:20.1%;--top:70%;--stair-color:#f8e6a1" data-stair="2" aria-label="3. Illustrate" aria-haspopup="dialog"><span>3. Illustrate</span></button>
+                <button type="button" class="stairs-hit" style="--step:3;--left:30%;--top:60%;--stair-color:#cbe9af" data-stair="3" aria-label="4. Describe" aria-haspopup="dialog"><span>4. Describe</span></button>
+                <button type="button" class="stairs-hit" style="--step:4;--left:39.9%;--top:50%;--stair-color:#9cdcc8" data-stair="4" aria-label="5. Narrate" aria-haspopup="dialog"><span>5. Narrate</span></button>
+                <button type="button" class="stairs-hit" style="--step:5;--left:49.9%;--top:40%;--stair-color:#a5d9ee" data-stair="5" aria-label="6. Explain" aria-haspopup="dialog"><span>6. Explain</span></button>
+                <button type="button" class="stairs-hit" style="--step:6;--left:60.1%;--top:30%;--stair-color:#a4bce7" data-stair="6" aria-label="7. Analyze" aria-haspopup="dialog"><span>7. Analyze</span></button>
+                <button type="button" class="stairs-hit" style="--step:7;--left:70.1%;--top:20%;--stair-color:#c4b4eb" data-stair="7" aria-label="8. Evaluate" aria-haspopup="dialog"><span>8. Evaluate</span></button>
+                <button type="button" class="stairs-hit" style="--step:8;--left:80.5%;--top:10%;--stair-color:#edb8dc" data-stair="8" aria-label="9. Teach" aria-haspopup="dialog"><span>9. Teach</span></button>
+                <button type="button" class="stairs-hit" style="--step:9;--left:89.7%;--top:0%;--stair-color:#efb5b9" data-stair="9" aria-label="10. Reflect" aria-haspopup="dialog"><span>10. Reflect</span></button>
+            </div>
             <figcaption><a href="about-images/critical-thinking-stairs.jpg">View the full-size Ten Stairs diagram</a></figcaption>
         </figure>
         <h3>Putting the Stairs to Work</h3>
         <p>Building this website gave me a chance to use the Stairs outside the classroom. Here’s how I applied them to a question readers face on the homepage: how do I find the books?</p>
-        <div class="topic-grid">
+        <details id="stairs-all" open>
+        <summary>Read all ten stairs and examples</summary>
+        <div class="topic-grid" id="stairs-examples">
 
             <article class="topic-card">
                 <h3>1. Identify</h3>
@@ -465,15 +497,24 @@
             </article>
 
         </div>
+        </details>
+        <dialog id="stair-dialog" aria-labelledby="stair-title" aria-describedby="stair-meaning stair-example">
+            <h3 id="stair-title"></h3>
+            <p id="stair-meaning"></p>
+            <h4>Putting the Stairs to Work</h4>
+            <p id="stair-example"></p>
+            <form method="dialog"><button class="library-button-outline" type="submit">Close</button></form>
+        </dialog>
     </section>
 
     <section id="recovery" class="library-section">
         <h2>The Journeyman</h2>
         <p>My journey into sobriety began in November 2021. Recovery has invited me to reconsider familiar habits, how I relate to others, and how I want to spend my days. I’m still learning what it means to participate more fully in my own life.</p>
         <p>Some days that means writing or painting. Other days it means dancing, cooking, gardening, or spending time with my cats. Sometimes the experience itself is enough.</p>
+        <p>I’ve discovered that joy is nice. It doesn’t have to last long. It can be fleeting. But knowing that joy can be found in the moments of everyday life is a joy in itself.</p>
         <figure class="about-photo">
             <img src="about-images/about-arizona.jpg" alt="Bradley Arnold with an arm outstretched above a mountain valley" loading="lazy" decoding="async">
-            <figcaption>Arizona, 2023</figcaption>
+            <figcaption>Camping in Coronado National Forest, Arizona, 2023</figcaption>
         </figure>
         <div class="book-actions">
             <a class="library-button-outline" href="recovery.html">Read My Recovery &amp; Living Page</a>
@@ -552,5 +593,24 @@
     <p>An Ongoing Conversation About Being Human</p>
 </footer>
 
+<script>
+    (() => {
+        const graphic = document.getElementById('stairs-graphic');
+        const dialog = document.getElementById('stair-dialog');
+        const examples = Array.from(document.querySelectorAll('#stairs-examples article'));
+        if (!graphic || !dialog || typeof dialog.showModal !== 'function' || examples.length !== 10) return;
+        graphic.querySelectorAll('button[data-stair]').forEach(button => button.addEventListener('click', () => {
+            const card = examples[Number(button.dataset.stair)];
+            const paragraphs = card.querySelectorAll('p');
+            document.getElementById('stair-title').textContent = card.querySelector('h3').textContent;
+            document.getElementById('stair-meaning').textContent = paragraphs[0].textContent;
+            document.getElementById('stair-example').textContent = paragraphs[1].textContent;
+            dialog.showModal();
+        }));
+        graphic.classList.add('is-interactive');
+        document.querySelector('.stairs-instruction').hidden = false;
+        document.getElementById('stairs-all').open = false;
+    })();
+</script>
 </body>
 </html>

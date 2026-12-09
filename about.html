@@ -94,6 +94,14 @@
             .stairs-graphic.is-interactive .stairs-hit:hover, .stairs-graphic.is-interactive .stairs-hit:focus-visible { background: var(--stair-color); }
             .stairs-hit span { position: static; width: auto; height: auto; clip-path: none; }
         }
+        /* Let the travel map fill the two remaining columns of the Explorer grid. */
+        .explorer-map { grid-column: span 2; min-width: 0; }
+        .explorer-map-figure { margin: 1.5rem 0 0; text-align: center; }
+        .explorer-map-figure img { display: block; width: 100%; height: auto; border-radius: 0.5rem; }
+        .explorer-map-figure figcaption { margin-top: 0.5rem; font-size: 0.95rem; }
+        @media (max-width: 900px) {
+            .explorer-map { grid-column: 1 / -1; }
+        }
     </style>
 </head>
 
@@ -243,6 +251,32 @@
             </article>
 
             <article class="topic-card">
+                <h3>China</h3>
+                <p>Hiking in the mountains of China was exhilarating and breathtaking. Some of the photographs I took there later found their way into my haiku.</p>
+                <figure class="about-photo">
+                    <img src="about-images/about-china.jpg" alt="A mountain ridge framed by pine trees" loading="lazy" decoding="async">
+                    <figcaption>Tai Shan, China</figcaption>
+                </figure>
+            </article>
+
+            <article class="topic-card">
+                <h3>Qatar</h3>
+                <p>Living in a desert was a different experience altogether.</p>
+                <figure class="about-photo">
+                    <img src="about-images/about-qatar.jpg" alt="A camel seen in close-up" loading="lazy" decoding="async">
+                    <figcaption>A camel in Qatar</figcaption>
+                </figure>
+            </article>
+
+            <article class="topic-card">
+                <h3>India</h3>
+                <figure class="about-photo">
+                    <img src="about-images/about-india-04.jpg" alt="A white bird standing among purple flowers" loading="lazy" decoding="async">
+                    <figcaption>Bird among flowers in Kerala, India</figcaption>
+                </figure>
+            </article>
+
+            <article class="topic-card">
 
                 <h3>Sudan</h3>
 
@@ -253,27 +287,13 @@
 
             </article>
 
-            <article class="topic-card">
-                <h3>China</h3>
-                <p>Hiking in the mountains of China was exhilarating and breathtaking. Some of the photographs I took there later found their way into my haiku.</p>
-                <figure class="about-photo">
-                    <img src="about-images/about-china.jpg" alt="A mountain ridge framed by pine trees" loading="lazy" decoding="async">
-                    <figcaption>Tai Shan, China</figcaption>
-                </figure>
-            </article>
-            <article class="topic-card">
-                <h3>Qatar</h3>
-                <p>Living in a desert was a different experience altogether.</p>
-                <figure class="about-photo">
-                    <img src="about-images/about-qatar.jpg" alt="A camel seen in close-up" loading="lazy" decoding="async">
-                    <figcaption>A camel in Qatar</figcaption>
-                </figure>
-            </article>
-            <article class="topic-card">
-                <h3>India</h3>
-                <figure class="about-photo">
-                    <img src="about-images/about-india-04.jpg" alt="A white bird standing among purple flowers" loading="lazy" decoding="async">
-                    <figcaption>Bird among flowers in Kerala, India</figcaption>
+            <article class="topic-card explorer-map">
+                <h3>My Journey Abroad</h3>
+                <figure class="explorer-map-figure">
+                    <a href="about-images/explorer-travel-map.png">
+                        <img src="about-images/explorer-travel-map.png" alt="Illustrated travel map tracing my journey from Bamenda to Bangkok, Guangzhou, Qingdao, Doha, Bengaluru, and Khartoum." width="1613" height="975" loading="lazy" decoding="async">
+                    </a>
+                    <figcaption><a href="about-images/explorer-travel-map.png">View the full-size map</a></figcaption>
                 </figure>
             </article>
         </div>
@@ -647,5 +667,6 @@
 </script>
 </body>
 </html>
+
 
 

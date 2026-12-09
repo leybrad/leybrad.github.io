@@ -22,6 +22,9 @@
                 row-gap: 16px;
             }
         }
+        .notebook-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 32px; align-items: start; }
+        .notebook-copy > p:first-child { margin-top: 0; }
+        @media (max-width: 600px) { .notebook-layout { grid-template-columns: 1fr; gap: 16px; } }
     </style>
 </head>
 <body>
@@ -152,13 +155,17 @@
 
     <section id="notebooks" class="library-section">
         <h2>From the Notebooks</h2>
-        <p class="library-subtitle">Conversations preserved on paper.</p>
-        <p>Behind many of my published writings are years of notebooks, journals, handwritten manuscripts, typed pages, and unfinished ideas.</p>
-        <p>Some contain the beginnings of stories completed decades later. Others preserve questions and observations that remain interesting to me today.</p>
-        <figure style="max-width: 20rem; margin: 1.5rem auto; text-align: center;">
-            <a href="readings/journal-8-april-1989.html"><img src="readings/journal-cover.jpg" alt="Cover of Bradley Arnold’s journal" loading="lazy" style="display: block; max-width: 100%; max-height: 20rem; margin-inline: auto;"></a>
-            <figcaption><a href="readings/journal-8-april-1989.html">Journal, 8 April 1989</a></figcaption>
-        </figure>
+        <div class="notebook-layout">
+            <div class="notebook-copy">
+                <p class="library-subtitle">Conversations preserved on paper.</p>
+                <p>Behind many of my published writings are years of notebooks, journals, handwritten manuscripts, typed pages, and unfinished ideas.</p>
+                <p>Some contain the beginnings of stories completed decades later. Others preserve questions and observations that remain interesting to me today.</p>
+            </div>
+            <figure style="max-width: 20rem; margin: 0 auto; text-align: center;">
+                <a href="readings/journal-8-april-1989.html"><img src="readings/journal-cover.jpg" alt="Cover of Bradley Arnold’s journal" loading="lazy" style="display: block; max-width: 100%; max-height: 20rem; margin-inline: auto;"></a>
+                <figcaption><a href="readings/journal-8-april-1989.html">Journal, 8 April 1989</a></figcaption>
+            </figure>
+        </div>
     </section>
 
     <section class="library-section">
@@ -187,5 +194,6 @@
         onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>
+
 
 

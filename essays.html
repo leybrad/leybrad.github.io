@@ -6,6 +6,23 @@
     <meta name="description" content="Explore Bradley Arnold's stories, essays, philosophical reflections, humor, imagination, and writings spanning nearly four decades.">
     <title>Stories &amp; Essays | Bradley Arnold</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .aligned-intro {
+            grid-template-areas: ". intro-heading" "intro-photo intro-body";
+            row-gap: 0;
+            align-items: start;
+        }
+        .aligned-intro-heading { grid-area: intro-heading; }
+        .aligned-intro > figure { grid-area: intro-photo; }
+        .aligned-intro-body { grid-area: intro-body; }
+        .aligned-intro-body > p:first-child { margin-top: 0; }
+        @media (max-width: 600px) {
+            .aligned-intro {
+                grid-template-areas: "intro-heading" "intro-photo" "intro-body";
+                row-gap: 16px;
+            }
+        }
+    </style>
 </head>
 <body>
 <header>

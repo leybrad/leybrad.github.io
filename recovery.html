@@ -25,12 +25,6 @@
                 row-gap: 16px;
             }
         }
-        .published-intro-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 25rem); align-items: start; gap: 32px; }
-        .published-copy > h3:first-child { margin-top: 0; }
-        .published-article-preview { margin: 0; text-align: center; }
-        .published-article-preview img { width: 100%; height: auto; display: block; border-radius: 4px; }
-        .published-article-preview figcaption { margin-top: 0.5rem; font-size: 0.95rem; }
-        @media (max-width: 700px) { .published-intro-layout { grid-template-columns: 1fr; gap: 16px; } .published-article-preview { max-width: 25rem; margin-inline: auto; } }
     
         .feature-split { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: start; margin: 30px 0; }
         .feature-split .feature-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; }
@@ -234,33 +228,26 @@
 
         <h2>Published Recovery Writings</h2>
 
-        <div class="published-intro-layout">
-            <div class="published-copy">
-                <h3>AA Agnostica</h3>
-        
-                <p>
-                    AA Agnostica has provided an opportunity
-                    for me to share my experiences and
-                    developing understanding of secular
-                    recovery with a wider community.
-                </p>
-        
-                <p>
-                    These four articles were published
-                    during February and March 2026.
-                    Read together, they reflect the
-                    continuing development of my
-                    understanding of recovery,
-                    spirituality, trust, and practice.
-                </p>
-            </div>
-            <figure class="published-article-preview">
-                <a href="https://aaagnostica.org/the-path-that-breathes/" target="_blank" rel="noopener noreferrer"><img src="images/published-recovery-article.jpg" alt="Screenshot of The Path That Breathes, an article by Bradley A. in AA Agnostica" loading="lazy" decoding="async" width="702" height="535"></a>
-                <figcaption><a href="https://aaagnostica.org/the-path-that-breathes/" target="_blank" rel="noopener noreferrer">The Path That Breathes</a> — AA Agnostica, February 8, 2026</figcaption>
-            </figure>
-        </div>
+        <h3>AA Agnostica</h3>
 
-        <div class="topic-grid">
+        <p>
+            AA Agnostica has provided an opportunity
+            for me to share my experiences and
+            developing understanding of secular
+            recovery with a wider community.
+        </p>
+
+        <p>
+            These four articles were published
+            during February and March 2026.
+            Read together, they reflect the
+            continuing development of my
+            understanding of recovery,
+            spirituality, trust, and practice.
+        </p>
+
+        <div class="feature-split">
+            <div class="topic-grid feature-card-grid">
 
             <article class="topic-card">
 
@@ -378,6 +365,11 @@
 
             </article>
 
+            </div>
+            <figure class="feature-photo">
+                <img src="images/recovery-light-through-clouds.jpg" alt="Sunlight breaking through a cloud-filled sky above silhouetted trees" width="1500" height="1125" loading="lazy" decoding="async">
+                <figcaption>Light through the clouds.</figcaption>
+            </figure>
         </div>
 
         <div class="book-actions">
@@ -467,6 +459,7 @@
         onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>
+
 
 
 

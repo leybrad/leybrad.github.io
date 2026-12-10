@@ -6,6 +6,22 @@
     <meta name="description" content="Explore the books of Bradley Arnold: recovery, memoir, fiction, philosophy, and life.">
     <title>Books | Bradley Arnold</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .feature-split { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: start; margin: 30px 0; }
+        .feature-split .feature-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; }
+        .feature-photo { min-width: 0; margin: 0; text-align: center; align-self: center; }
+        .feature-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+        .feature-photo figcaption { margin-top: .5rem; font-size: .9rem; }
+        .feature-copy > :first-child { margin-top: 0; }
+        .feature-split .feature-single-card { margin: 0; }
+        @media (max-width: 800px) {
+            .feature-split { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+            .feature-photo { max-width: 34rem; width: 100%; margin-inline: auto; }
+        }
+        @media (max-width: 520px) {
+            .feature-split .feature-card-grid { grid-template-columns: minmax(0, 1fr); }
+        }
+    </style>
 </head>
 <body>
 <header>
@@ -110,6 +126,8 @@
 
     <section id="gift-copies" class="library-section">
         <h2>Complimentary Recovery PDFs</h2>
+        <div class="feature-split">
+            <div class="feature-copy">
         <h3>Giving Back to the Fellowship</h3>
         <p>Neither my recovery nor my recovery writings would have been possible without the people I’ve met along the way. Their willingness to share their struggles, discoveries, laughter, and hope helped me discover things about myself and about living that I might never have discovered alone. Although my name appears on the covers, many people have unknowingly contributed to the words inside.</p>
         <p>Offering <em>When Joy Says Begin</em> and <em>The Red Key</em> as complimentary PDFs is one way I can give back. If you’re in recovery, you’re welcome to request either or both books, whatever your financial circumstances, how long you’ve been in recovery, or whether you belong to a recovery program. The books are a gift, without obligation or expectation.</p>
@@ -117,6 +135,12 @@
         <p>The button opens a draft email. Tell me which book or books you’d like. A preferred name is welcome, and anything you choose to share about your recovery is optional. I’ll use what you share to respond to your request. Ordinary email isn’t necessarily secure, so share only what you’re comfortable sending.</p>
         <div class="book-actions"><a class="library-button-outline" href="mailto:info@bradleyarnold.info?subject=Complimentary%20Recovery%20PDF%20Request&amp;body=Hello%20Bradley%2C%0D%0A%0D%0AI%E2%80%99d%20like%20to%20request%20a%20complimentary%20PDF%20of%20your%20recovery%20writing.%0D%0A%0D%0ABook%20or%20books%20requested%20(When%20Joy%20Says%20Begin%2C%20The%20Red%20Key%2C%20or%20both)%3A%0D%0APreferred%20name%20(optional)%3A%0D%0AAnything%20you%E2%80%99d%20like%20to%20share%20about%20your%20recovery%20(optional)%3A%0D%0A%0D%0AThank%20you.">Request a Complimentary PDF</a></div>
         <p>You can also email me directly at <a href="mailto:info@bradleyarnold.info">info@bradleyarnold.info</a>.</p>
+            </div>
+            <figure class="feature-photo">
+                <img src="images/recovery-no-matter-what.jpg" alt="Blue painted rock with yellow letters reading No Matter What and a small flower" width="1500" height="1125" loading="lazy">
+                <figcaption>No Matter What.</figcaption>
+            </figure>
+        </div>
     </section>
 
     <section class="library-section">
@@ -133,3 +157,4 @@
 </footer>
 </body>
 </html>
+

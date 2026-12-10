@@ -31,6 +31,21 @@
         .published-article-preview img { width: 100%; height: auto; display: block; border-radius: 4px; }
         .published-article-preview figcaption { margin-top: 0.5rem; font-size: 0.95rem; }
         @media (max-width: 700px) { .published-intro-layout { grid-template-columns: 1fr; gap: 16px; } .published-article-preview { max-width: 25rem; margin-inline: auto; } }
+    
+        .feature-split { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: start; margin: 30px 0; }
+        .feature-split .feature-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; }
+        .feature-photo { min-width: 0; margin: 0; text-align: center; align-self: center; }
+        .feature-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+        .feature-photo figcaption { margin-top: .5rem; font-size: .9rem; }
+        .feature-copy > :first-child { margin-top: 0; }
+        .feature-split .feature-single-card { margin: 0; }
+        @media (max-width: 800px) {
+            .feature-split { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+            .feature-photo { max-width: 34rem; width: 100%; margin-inline: auto; }
+        }
+        @media (max-width: 520px) {
+            .feature-split .feature-card-grid { grid-template-columns: minmax(0, 1fr); }
+        }
     </style>
 </head>
 
@@ -188,11 +203,17 @@
     <section id="beyond-sobriety" class="library-section">
         <h2>Beyond Sobriety</h2>
         <p>Putting down the drink was an essential beginning. Many of the fears, habits, and ways of responding to life that accompanied my drinking remained with me.</p>
-        <div class="topic-grid">
+        <div class="feature-split">
+            <div class="topic-grid feature-card-grid">
             <article class="topic-card"><h3>Sobriety</h3><p>I’m learning to live without relying on alcohol to manage what I feel.</p></article>
             <article class="topic-card"><h3>Recovery</h3><p>I’m looking at the patterns that shaped how I relate to myself and other people.</p></article>
             <article class="topic-card"><h3>Work</h3><p>I’m learning to put what I discover into action.</p></article>
             <article class="topic-card"><h3>Practice</h3><p>I’m learning to take part in ordinary life, even when I can’t control how it goes.</p></article>
+            </div>
+            <figure class="feature-photo">
+                <img src="images/beyond-sobriety-cornstalks.jpg" alt="Bradley smiling among tall cornstalks" width="1500" height="1125" loading="lazy">
+                <figcaption>Among the cornstalks.</figcaption>
+            </figure>
         </div>
     </section>
 
@@ -446,6 +467,7 @@
         onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>
+
 
 
 

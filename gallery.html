@@ -19,6 +19,21 @@
         .gallery-draft .library-button-outline { display: inline-block; padding: .35em .7em; border: 1px solid #46665b; color: #36594e; }
         .gallery-draft a:focus-visible { outline: 2px solid #36594e; outline-offset: 3px; }
         .category-picture { display: block; width: auto; height: auto; max-width: 100%; max-height: 10rem; margin: 0 auto .75rem; border-radius: .35rem; }
+    
+        .feature-split { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; align-items: start; margin: 30px 0; }
+        .feature-split .feature-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; }
+        .feature-photo { min-width: 0; margin: 0; text-align: center; align-self: center; }
+        .feature-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+        .feature-photo figcaption { margin-top: .5rem; font-size: .9rem; }
+        .feature-copy > :first-child { margin-top: 0; }
+        .feature-split .feature-single-card { margin: 0; }
+        @media (max-width: 800px) {
+            .feature-split { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+            .feature-photo { max-width: 34rem; width: 100%; margin-inline: auto; }
+        }
+        @media (max-width: 520px) {
+            .feature-split .feature-card-grid { grid-template-columns: minmax(0, 1fr); }
+        }
     </style>
 </head>
 <body>
@@ -46,7 +61,8 @@
     </section>
     <section class="library-section" id="photography">
         <h2>Explore by Category</h2>
-        <div class="topic-grid">
+        <div class="feature-split">
+            <div class="topic-grid feature-card-grid">
             <article class="topic-card">
                 <a href="art/humor.html" aria-label="Explore Humor"><img class="category-picture" src="art-gallery-images/caught-the-moon.jpg" alt="" loading="lazy"></a>
                 <h3><a href="art/humor.html">Humor</a></h3>
@@ -67,16 +83,27 @@
                 <h3><a href="art/selfies.html">Selfies</a></h3>
                 <p>Pictures of me close to home, far away, and pulling faces.</p>
             </article>
+            </div>
+            <figure class="feature-photo">
+                <img src="images/gallery-railway-reflection.jpg" alt="Steel railway bridge reflected in a calm river framed by autumn trees" width="1500" height="1125" loading="lazy">
+                <figcaption>Under the railway bridge.</figcaption>
+            </figure>
         </div>
     </section>
     <section class="library-section">
         <h2>Stories &amp; Poetry in Pictures</h2>
-        <div class="topic-grid">
+        <div class="feature-split">
+            <div class="feature-single-card">
             <article class="topic-card">
                 <a href="art/stories-and-poetry.html" aria-label="Explore Stories &amp; Poetry in Pictures"><img class="category-picture" src="art-gallery-images/mountain-haikus.jpg" alt="" loading="lazy"></a>
                 <h3><a href="art/stories-and-poetry.html">Stories &amp; Poetry in Pictures</a></h3>
                 <p>The Wisdom of the Mountains, Little Buddha, Blobs in Space, and Hiking Tai Shan.</p>
             </article>
+            </div>
+            <figure class="feature-photo">
+                <img src="images/stories-desert-cat.jpg" alt="A black cat exploring a sandstone ledge overlooking a desert landscape" width="1500" height="1125" loading="lazy">
+                <figcaption>At the edge of the desert.</figcaption>
+            </figure>
         </div>
     </section>
     <section class="library-section">
@@ -105,4 +132,5 @@
         onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>
+
 

@@ -27,8 +27,11 @@
         .feature-photo figcaption { margin-top: .5rem; font-size: .9rem; }
         .feature-copy > :first-child { margin-top: 0; }
         .feature-split .feature-single-card { margin: 0; }
+        .feature-split.featured-essay { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
+        .featured-essay .feature-photo a { display: block; }
+        .featured-essay .feature-photo a:hover img { outline: 2px solid #46665b; outline-offset: 2px; }
         @media (max-width: 800px) {
-            .feature-split { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+            .feature-split, .feature-split.featured-essay { grid-template-columns: minmax(0, 1fr); gap: 20px; }
             .feature-photo { max-width: 34rem; width: 100%; margin-inline: auto; }
         }
         @media (max-width: 520px) {
@@ -58,6 +61,26 @@
         <p>My creativity grows out of my passions, my inner conflicts and turmoil, my recovery, and my search for joy. My travels and the things I experience close to home find their way into my writing, my photographs, my paintings, and the other things I make.</p>
         <p>Sometimes I see a shot, a bit of shading, or a group of lines that looks so magnificent it seems like joy. That’s why I take photos and videos wherever I go. Sometimes what I capture becomes a story or a poem. Sometimes the picture says enough on its own.</p>
         <p><a href="#discussion">Join the Conversation <hyvor-talk-comment-count page-id="art-and-photography"></hyvor-talk-comment-count></a></p>
+    </section>
+    <section class="library-section" id="featured" aria-labelledby="featured-heading">
+        <h2 id="featured-heading">Featured</h2>
+        <div class="feature-split featured-essay">
+            <div class="feature-copy">
+                <h3>An Ant’s World</h3>
+                <p class="library-subtitle">A photo essay more than thirty years in the making.</p>
+                <p>Ants have fascinated me for much of my life. In this essay, the questions I asked as a young man come into conversation with the ones I still ask today.</p>
+                <p>Through photographs, poetry, and reflections, I invite you to look at the familiar world from a different perspective — to imagine the world of an ant without seeing the ant itself.</p>
+                <div class="book-actions">
+                    <a class="library-button-outline" href="art-gallery-images/an-ants-world.pdf">Read the Photo Essay (PDF)</a>
+                </div>
+            </div>
+            <figure class="feature-photo">
+                <a href="art-gallery-images/an-ants-world.pdf" aria-label="Read An Ant’s World (PDF)">
+                    <img src="art-gallery-images/an-ants-world.jpg" alt="Five photographs of the world from near ground level: purple flowers, mushrooms, tree roots, red tulips, and rippling water.">
+                </a>
+                <figcaption>An Ant’s World — photographs and words by Bradley Arnold</figcaption>
+            </figure>
+        </div>
     </section>
     <section class="library-section" id="photography">
         <h2>Explore by Category</h2>
@@ -97,7 +120,7 @@
             <article class="topic-card">
                 <a href="art/stories-and-poetry.html" aria-label="Explore Stories &amp; Poetry in Pictures"><img class="category-picture" src="art-gallery-images/mountain-haikus.jpg" alt="" loading="lazy"></a>
                 <h3><a href="art/stories-and-poetry.html">Stories &amp; Poetry in Pictures</a></h3>
-                <p>The Wisdom of the Mountains, Little Buddha, Blobs in Space, Hiking Tai Shan, and Snow Buddhas.</p>
+                <p>The Wisdom of the Mountains, Little Buddha, Blobs in Space, Hiking Tai Shan, Snow Buddhas, and An Ant’s World.</p>
             </article>
             </div>
             <figure class="feature-photo">

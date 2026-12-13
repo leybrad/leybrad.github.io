@@ -25,6 +25,17 @@
         .notebook-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 32px; align-items: start; }
         .notebook-copy > p:first-child { margin-top: 0; }
         @media (max-width: 600px) { .notebook-layout { grid-template-columns: 1fr; gap: 16px; } }
+        .featured-story-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: center; }
+        .featured-story-copy > :first-child { margin-top: 0; }
+        .featured-story-photo { margin: 0; text-align: center; }
+        .featured-story-photo a { display: block; }
+        .featured-story-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+        .featured-story-photo a:hover img, .featured-story-photo a:focus-visible img { outline: 2px solid #46665b; outline-offset: 2px; }
+        .featured-story-photo figcaption { margin-top: .5rem; font-size: .9rem; }
+        @media (max-width: 600px) {
+            .featured-story-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+            .featured-story-photo { max-width: 34rem; width: 100%; margin-inline: auto; }
+        }
     </style>
 </head>
 <body>
@@ -67,8 +78,30 @@
         </div>
     </section>
 
+    <section class="library-section" id="featured" aria-labelledby="featured-story-heading">
+        <h2 id="featured-story-heading">Featured Story</h2>
+        <div class="featured-story-layout">
+            <div class="featured-story-copy">
+                <h3>Hey! You KGB?</h3>
+                <p class="library-subtitle">An unexpected encounter on a beach in Santa Barbara.</p>
+                <p>One morning in 1986, I woke up on a beach to a question I never expected to hear. As strange as the encounter was, the story of how I got there was an adventure in itself.</p>
+                <p>Read the original story, then join me as I retrace the journey through four video narrations, beginning at the end and working backward.</p>
+                <div class="book-actions">
+                    <a class="library-button-outline" href="readings/hey-you-kgb.html">Read the Story</a>
+                    <a class="library-button-outline" href="readings/hey-you-kgb.html#video-narrations">Watch the Video Narrations</a>
+                </div>
+            </div>
+            <figure class="featured-story-photo">
+                <a href="readings/hey-you-kgb.html" aria-label="Read Hey! You KGB?">
+                    <img src="images/santa-barbara-sunrise.jpg" alt="Violet and golden sunrise over the waterfront in Santa Barbara" width="1271" height="1025">
+                </a>
+                <figcaption>Sunrise in Santa Barbara — taken just moments after the encounter.</figcaption>
+            </figure>
+        </div>
+    </section>
+
     <section id="categories" class="library-section">
-        <h2 id="featured">Different Forms of Exploration</h2>
+        <h2>Different Forms of Exploration</h2>
         <p>Some ideas seem to belong in stories. Others find their voices in essays, poems, conversations, or memories.</p>
         <div class="topic-grid">
             <article class="topic-card">
@@ -235,4 +268,5 @@
         onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>
+
 

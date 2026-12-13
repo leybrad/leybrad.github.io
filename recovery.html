@@ -40,7 +40,8 @@
         @media (max-width: 520px) {
             .feature-split .feature-card-grid { grid-template-columns: minmax(0, 1fr); }
         }
-        .river-feature-split { grid-template-columns: repeat(2,minmax(0,1fr)); align-items:center; margin-bottom:0; }
+        .river-feature-split { grid-template-columns: minmax(0,1fr) minmax(0,20rem); align-items:center; margin-bottom:0; }
+        .river-feature-split .feature-photo { width:100%; max-width:20rem; margin-inline:auto; }
         @media (max-width: 760px) { .river-feature-split { grid-template-columns: minmax(0,1fr); } }
     </style>
 </head>
@@ -88,28 +89,6 @@
             <a class="library-button-outline" href="books.html#gift-copies">Request a Complimentary PDF</a>
             <a class="library-button-outline" href="#published">Read Published Articles</a>
         </div>
-        </div>
-    </section>
-
-    <section id="between-life-and-death" class="library-section" aria-labelledby="between-life-and-death-heading">
-        <h2 id="between-life-and-death-heading">Featured Piece</h2>
-        <div class="feature-split river-feature-split">
-            <div class="feature-copy">
-                <h3>Between Life and Death</h3>
-                <p class="library-subtitle">Two stories written within twenty-four hours in Bangkok, 1989.</p>
-                <p>Long before I began my journey into recovery, I was asking questions about the nature and meaning of life. A frightening experience in the River Kwai led me to explore these questions through two very different pieces of writing: one drawn from experience, the other from imagination.</p>
-                <p>Decades later, I find myself returning to those same questions, with new experiences, new perspectives, and perhaps even more curiosity than I had then.</p>
-                <div class="book-actions">
-                    <a class="library-button-outline" href="between-life-and-death.html">Explore the Collection</a>
-                    <a class="library-button-outline" href="between-life-and-death.html#one-more-kick">Read One More Kick</a>
-                </div>
-            </div>
-            <figure class="feature-photo">
-                <a href="between-life-and-death.html" aria-label="Explore Between Life and Death">
-                    <img src="https://i.ytimg.com/vi/VNCi_6bOVuA/hqdefault.jpg" alt="Preview of Bradley Arnold’s River Kwai Adventures video" width="480" height="360" style="width:100%;height:auto;">
-                </a>
-                <figcaption>River Kwai Adventures — video narration by Bradley Arnold</figcaption>
-            </figure>
         </div>
     </section>
 
@@ -216,6 +195,28 @@
             of living.
         </p>
 
+    </section>
+
+    <section id="between-life-and-death" class="library-section" aria-labelledby="between-life-and-death-heading">
+        <h2 id="between-life-and-death-heading">Featured Piece</h2>
+        <div class="feature-split river-feature-split">
+            <div class="feature-copy">
+                <h3>Between Life and Death</h3>
+                <p class="library-subtitle">Two stories written within twenty-four hours in Bangkok, 1989.</p>
+                <p>Long before I began my journey into recovery, I was asking questions about the nature and meaning of life. A frightening experience in the River Kwai led me to explore these questions through two very different pieces of writing: one drawn from experience, the other from imagination.</p>
+                <p>Decades later, I find myself returning to those same questions, with new experiences, new perspectives, and perhaps even more curiosity than I had then.</p>
+                <div class="book-actions">
+                    <a class="library-button-outline" href="between-life-and-death.html">Explore the Collection</a>
+                    <a class="library-button-outline" href="between-life-and-death.html#one-more-kick">Read One More Kick</a>
+                </div>
+            </div>
+            <figure class="feature-photo">
+                <a href="between-life-and-death.html" aria-label="Explore Between Life and Death">
+                    <img src="https://i.ytimg.com/vi/VNCi_6bOVuA/hqdefault.jpg" alt="Preview of Bradley Arnold’s River Kwai Adventures video" width="480" height="360" style="width:100%;height:auto;">
+                </a>
+                <figcaption>River Kwai Adventures — video narration by Bradley Arnold</figcaption>
+            </figure>
+        </div>
     </section>
 
     <section id="beyond-sobriety" class="library-section">
@@ -483,12 +484,3 @@
         onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-

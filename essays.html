@@ -25,16 +25,16 @@
         .notebook-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 32px; align-items: start; }
         .notebook-copy > p:first-child { margin-top: 0; }
         @media (max-width: 600px) { .notebook-layout { grid-template-columns: 1fr; gap: 16px; } }
-        .featured-story-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: center; }
+        .featured-story-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 22rem); gap: 28px; align-items: center; }
         .featured-story-copy > :first-child { margin-top: 0; }
-        .featured-story-photo { margin: 0; text-align: center; }
+        .featured-story-photo { width:100%; max-width:22rem; margin: 0 auto; text-align: center; }
         .featured-story-photo a { display: block; }
         .featured-story-photo img { display: block; width: 100%; height: auto; border-radius: 6px; }
         .featured-story-photo a:hover img, .featured-story-photo a:focus-visible img { outline: 2px solid #46665b; outline-offset: 2px; }
         .featured-story-photo figcaption { margin-top: .5rem; font-size: .9rem; }
         @media (max-width: 600px) {
             .featured-story-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-            .featured-story-photo { max-width: 34rem; width: 100%; margin-inline: auto; }
+            .featured-story-photo { width: 100%; margin-inline: auto; }
         }
     </style>
 </head>
@@ -272,6 +272,3 @@
         onload="hyvorTalkCommentCounts.load({'website-id': 16974})"></script>
 </body>
 </html>
-
-
-

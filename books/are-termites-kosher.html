@@ -15,6 +15,22 @@
 
     <link rel="stylesheet" href="../style.css">
 
+    <style>
+        .memoir-house-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+            align-items: start;
+            gap: 2rem;
+        }
+        .memoir-house-text > p:first-child { margin-top: 0; }
+        .memoir-house-text > p:last-child { margin-bottom: 0; }
+        .memoir-house-photo { margin: 0; text-align: center; min-width: 0; }
+        @media (max-width: 700px) {
+            .memoir-house-layout { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+            .memoir-house-photo { width: 100%; max-width: 32rem; justify-self: center; }
+        }
+    </style>
+
 </head>
 
 <body>
@@ -140,53 +156,68 @@
 
         <h2>Beyond the Familiar</h2>
 
-        <p>
-            Going to Cameroon meant leaving
-            behind much of what was familiar
-            to me.
-        </p>
+        <div class="memoir-house-layout">
+            <div class="memoir-house-text">
 
-        <p>
-            The languages, landscapes, foods,
-            customs, expectations, and rhythms
-            of everyday life presented opportunities
-            for discovery that extended far
-            beyond my responsibilities as
-            a Peace Corps volunteer.
-        </p>
+                <p>
+                    Going to Cameroon meant leaving
+                    behind much of what was familiar
+                    to me.
+                </p>
 
-        <p>
-            Things I had previously taken for
-            granted were no longer necessarily
-            things I could take for granted.
-        </p>
+                <p>
+                    The languages, landscapes, foods,
+                    customs, expectations, and rhythms
+                    of everyday life presented opportunities
+                    for discovery that extended far
+                    beyond my responsibilities as
+                    a Peace Corps volunteer.
+                </p>
 
-        <p>
-            Sometimes the differences were
-            confusing. Sometimes they were
-            wonderfully amusing. Sometimes
-            they revealed possibilities I
-            had never considered.
-        </p>
+                <p>
+                    Things I had previously taken for
+                    granted were no longer necessarily
+                    things I could take for granted.
+                </p>
 
-        <p>
-            But Cameroon was not simply
-            somewhere unfamiliar.
-        </p>
+                <p>
+                    Sometimes the differences were
+                    confusing. Sometimes they were
+                    wonderfully amusing. Sometimes
+                    they revealed possibilities I
+                    had never considered.
+                </p>
 
-        <p>
-            It became somewhere I lived.
-            Somewhere I worked, developed
-            friendships, experienced adventures,
-            and accumulated memories that
-            have remained with me throughout
-            my life.
-        </p>
+                <p>
+                    But Cameroon was not simply
+                    somewhere unfamiliar.
+                </p>
 
-        <p>
-            This book is an opportunity
-            to share something of that experience.
-        </p>
+                <p>
+                    It became somewhere I lived.
+                    Somewhere I worked, developed
+                    friendships, experienced adventures,
+                    and accumulated memories that
+                    have remained with me throughout
+                    my life.
+                </p>
+
+                <p>
+                    This book is an opportunity
+                    to share something of that experience.
+                </p>
+            </div>
+            <figure class="memoir-house-photo">
+                <img src="principals-house-cameroon-1985.jpg"
+                     alt="The school principal's house on a green hillside in Cameroon beneath a cloudy sky"
+                     width="1530" height="1008" loading="lazy"
+                     style="display: block; width: 100%; height: auto; border-radius: 4px;">
+                <figcaption style="margin-top: 0.65rem; font-size: 0.95rem; line-height: 1.5;">
+                    The school principal’s new house, Cameroon, 1985.<br>
+                    Just an ordinary house on a beautiful hillside? You may see it a little differently after reading the book.
+                </figcaption>
+            </figure>
+        </div>
 
     </section>
 
@@ -627,77 +658,7 @@
     </section>
 
 
-    <!-- HISTORICAL PHOTOGRAPHS -->
-
-    <section id="photographs" class="library-section">
-
-        <h2>Cameroon Through the Camera</h2>
-
-        <p>
-            Photographs offer another way
-            of returning to experiences
-            from the past.
-        </p>
-
-        <p>
-            A photograph may preserve
-            the appearance of a place,
-            the expression on someone's
-            face, or a moment of everyday
-            life that might otherwise
-            have been forgotten.
-        </p>
-
-        <p>
-            The photographs from my time
-            in Cameroon provide a visual
-            companion to the experiences
-            described in this memoir.
-        </p>
-
-        <p>
-            They also belong to the
-            larger collection of memories
-            from my years living abroad.
-        </p>
-
-        <figure style="max-width: 680px; margin: 1.75rem auto; text-align: center;">
-            <img src="principals-house-cameroon-1985.jpg"
-                 alt="The school principal's house on a green hillside in Cameroon beneath a cloudy sky"
-                 width="1530" height="1008" loading="lazy"
-                 style="display: block; width: 100%; height: auto; border-radius: 4px;">
-            <figcaption style="margin-top: 0.65rem; font-size: 0.95rem; line-height: 1.5;">
-                The school principal’s new house, Cameroon, 1985.<br>
-                Just an ordinary house on a beautiful hillside? You may see it a little differently after reading the book.
-            </figcaption>
-        </figure>
-
-        <!--
-            Future additions:
-
-            Photographs of Cameroon.
-            Peace Corps photographs.
-            Schools and classrooms.
-            Villages and landscapes.
-            People and everyday life.
-
-            Include dates, locations, and
-            personal recollections where known.
-        -->
-
-        <div class="book-actions">
-
-            <a class="library-button-outline"
-               href="../gallery.html#photography">
-                Explore the Photography Collection
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- CAMEROON PAINTINGS -->
+<!-- CAMEROON PAINTINGS -->
 
     <section id="cameroon-art" class="library-section">
 

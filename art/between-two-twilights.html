@@ -17,7 +17,7 @@
     <style>
         .film-essay { max-width: 64rem; }
         .film-intro { max-width: 48rem; }
-        .film-player { width: 100%; display: block; background: #0e1011; border-radius: 5px; aspect-ratio: 16 / 9; }
+        .film-player { width: 100%; height: auto; display: block; object-fit: contain; background: #0e1011; border-radius: 5px; aspect-ratio: 16 / 9; }
         .film-figure { margin: 1.7rem 0 0; }
         .film-figure figcaption { color: var(--accent); font-size: .9rem; text-align: center; padding-top: .65rem; }
         .film-script { margin: 1.6rem 0; border: 1px solid var(--border); background: #fffdf9; border-radius: 5px; padding: .9rem 1.2rem; }
@@ -52,7 +52,7 @@
             <p>From the first light of dawn to the rising of the moon, I reflect on the quiet beauty of beginnings and endings.</p>
         </div>
         <figure class="film-figure">
-            <video class="film-player" controls playsinline preload="none" poster="between-two-twilights-poster.jpg" width="1920" height="1080" aria-label="Between Two Twilights, narrated photographic film">
+            <video class="film-player" controls playsinline preload="none" poster="between-two-twilights-poster.jpg" width="1600" height="900" aria-label="Between Two Twilights, narrated photographic film">
                 <source src="between-two-twilights.mp4" type="video/mp4">
                 Your browser does not support embedded video. <a href="between-two-twilights.mp4">Open the film directly.</a>
             </video>

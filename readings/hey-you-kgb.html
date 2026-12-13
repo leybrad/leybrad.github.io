@@ -6,6 +6,18 @@
     <meta name="description" content="A mysterious stranger interrupts a quiet morning on a beach.">
     <title>Hey! You KGB? | Bradley Arnold</title>
     <link rel="stylesheet" href="../style.css">
+    <style>
+        .kgb-video-section { max-width: 62rem; margin-inline: auto; }
+        .kgb-video-intro { max-width: 44rem; }
+        .kgb-video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+        .kgb-video-card { min-width: 0; padding: 1rem; display: flex; flex-direction: column; gap: .6rem; background: #fffdf9; border: 1px solid var(--border, #d8d9d2); border-radius: 5px; }
+        .kgb-video-card h3 { font-size: 1.18rem; margin: 0; }
+        .kgb-video-card p { margin: 0; }
+        .kgb-video-card .kgb-runtime { font-size: .87rem; color: var(--accent, #46665b); }
+        .kgb-video-frame { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 4px; background: #161d20; display: block; }
+        .kgb-video-card .kgb-youtube-link { margin-top: auto; padding-top: .35rem; font-size: .9rem; }
+        @media (max-width: 720px) { .kgb-video-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; } }
+    </style>
 </head>
 <body>
 <header>
@@ -52,11 +64,53 @@
             <img src="../images/santa-barbara-sunrise.jpg" alt="A violet and golden sunrise over the waterfront in Santa Barbara." width="1271" height="1025" style="display: block; width: 100%; height: auto; border-radius: 5px;">
             <figcaption style="margin-top: 0.6rem; font-size: 0.9rem; font-style: italic; color: #46665b;">Sunrise in Santa Barbara, taken just moments after the encounter described in this story.</figcaption>
         </figure>
+    </article>
+    <section class="library-section kgb-video-section" id="video-narrations" aria-labelledby="kgb-video-heading">
+        <h2 id="kgb-video-heading">How Did I End Up on That Beach?</h2>
+        <div class="kgb-video-intro">
+            <p>In January 1986, having recently graduated from college and awaiting my departure for the Peace Corps, I set out on an adventure inspired by Jack Kerouac’s <em>On the Road</em>.</p>
+            <p>Nearly forty years later, I recorded these four stories, beginning at the end and working my way backward. Each encounter leads to another, gradually revealing how I came to be sleeping on a beach in Santa Barbara.</p>
+            <p>Little did I know that this journey would be the beginning of a lifetime of exploration.</p>
+            <p class="library-subtitle">Four video narrations recorded in August 2024 · 13 minutes, 59 seconds</p>
+        </div>
+        <div class="kgb-video-grid">
+            <div class="kgb-video-card">
+                <h3>Part 1 — You KGB?</h3>
+                <p class="kgb-runtime">2:58</p>
+                <iframe class="kgb-video-frame" src="https://www.youtube-nocookie.com/embed/wRFfTo5ty7A" title="Part 1 — You KGB?" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p>A morning on the beach in Santa Barbara takes a decidedly unexpected turn.</p>
+                <p class="kgb-youtube-link"><a href="https://www.youtube.com/watch?v=wRFfTo5ty7A">Watch Part 1 on YouTube</a></p>
+            </div>
+            <div class="kgb-video-card">
+                <h3>Part 2 — Sorry Charlie</h3>
+                <p class="kgb-runtime">3:49</p>
+                <iframe class="kgb-video-frame" src="https://www.youtube-nocookie.com/embed/HD6uzq9VpUY" title="Part 2 — Sorry Charlie" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p>A ride with an artist leads to a conversation about life, identity, loneliness, and poetry.</p>
+                <p class="kgb-youtube-link"><a href="https://www.youtube.com/watch?v=HD6uzq9VpUY">Watch Part 2 on YouTube</a></p>
+            </div>
+            <div class="kgb-video-card">
+                <h3>Part 3 — First Time Hitching</h3>
+                <p class="kgb-runtime">3:06</p>
+                <iframe class="kgb-video-frame" src="https://www.youtube-nocookie.com/embed/i38OOEFE59A" title="Part 3 — First Time Hitching" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p>My first attempt at hitchhiking introduces me to Kirk, Buddhism, meditation, and an unexpected friendship.</p>
+                <p class="kgb-youtube-link"><a href="https://www.youtube.com/watch?v=i38OOEFE59A">Watch Part 3 on YouTube</a></p>
+            </div>
+            <div class="kgb-video-card">
+                <h3>Part 4 — You Don’t Know Jack</h3>
+                <p class="kgb-runtime">4:06</p>
+                <iframe class="kgb-video-frame" src="https://www.youtube-nocookie.com/embed/YlcA0UGA8aI" title="Part 4 — You Don’t Know Jack" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p>Inspired by Jack Kerouac, I set out on my first big adventure before joining the Peace Corps.</p>
+                <p class="kgb-youtube-link"><a href="https://www.youtube.com/watch?v=YlcA0UGA8aI">Watch Part 4 on YouTube</a></p>
+            </div>
+        </div>
+    </section>
+    <section class="library-section" style="max-width: 44rem; margin-inline: auto;">
         <h3>Join the Conversation</h3>
         <p><a href="mailto:info@bradleyarnold.info?subject=Hey%21%20You%20KGB%3F">Send me a note about this piece</a>.</p>
         <p><a href="../books.html">Shop the Books</a></p>
-    </article>
+    </section>
 </main>
 </body>
 </html>
+
 

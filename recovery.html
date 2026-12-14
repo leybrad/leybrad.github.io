@@ -43,6 +43,13 @@
         .river-feature-split { grid-template-columns: minmax(0,1fr) minmax(0,20rem); align-items:center; margin-bottom:0; }
         .river-feature-split .feature-photo { width:100%; max-width:20rem; margin-inline:auto; }
         @media (max-width: 760px) { .river-feature-split { grid-template-columns: minmax(0,1fr); } }
+        .recovery-joy figure { margin: 0; }
+        .recovery-joy-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+        .recovery-joy-photos img { display: block; width: 100%; height: auto; border-radius: 6px; }
+        .recovery-joy figcaption { margin-top: .75rem; font-style: italic; }
+        @media (max-width: 540px) {
+            .recovery-joy-photos { grid-template-columns: minmax(0, 1fr); }
+        }
     </style>
 </head>
 
@@ -247,6 +254,18 @@
             <article class="topic-card"><h3>Staying Connected Without Losing Myself</h3><p>I’m learning to care for other people without depending on their approval to feel worthwhile.</p></article>
             <article class="topic-card"><h3>Practicing What I Discover</h3><p>Writing helps me understand what I’m doing. Practicing it in my daily life is often harder.</p></article>
         </div>
+    </section>
+
+    <section id="where-joy-finds-us" class="library-section recovery-joy">
+        <h2>Where Joy Finds Us</h2>
+        <figure>
+            <div class="recovery-joy-photos">
+                <img src="images/recovery-joy-cat-by-the-window.webp" alt="A hand brushes a cat beside a sunny window." width="960" height="720" loading="lazy">
+                <img src="images/recovery-joy-painted-pots.webp" alt="A row of brightly hand-painted plant pots." width="960" height="720" loading="lazy">
+                <img src="images/recovery-joy-bradley-and-rosie-at-sunset.webp" alt="Bradley smiles beside Rosie beneath orange clouds reflected in a still lake." width="960" height="720" loading="lazy">
+            </div>
+            <figcaption>Sometimes joy begins with a sunny window, a splash of color, or a little company at the end of the day.</figcaption>
+        </figure>
     </section>
 
     <section id="published" class="library-section">

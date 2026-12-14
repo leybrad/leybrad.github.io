@@ -24,6 +24,13 @@
 
     <link rel="stylesheet" href="style.css">
     <style>
+/* Keep the welcome portrait sized if the shared stylesheet is unavailable. */
+.welcome .portrait { max-width: 250px; margin-inline: auto; }
+.welcome .portrait img { display: block; width: 100%; height: auto; }
+@media (max-width: 600px) {
+    .welcome .portrait { max-width: 230px; }
+}
+
 /* Homepage featured work */
 .home-site-heading {
     display: flex;
@@ -126,7 +133,7 @@
 
         <figure style="margin: 0; min-width: 0; text-align: center;">
             <div class="portrait">
-                <img src="images/Author.jpg" alt="Bradley Arnold with cherry blossoms in Washington, D.C.">
+                <img src="images/Author.jpg" width="250" height="250" alt="Bradley Arnold with cherry blossoms in Washington, D.C.">
             </div>
             <figcaption style="font-size: .9rem; margin-top: .5rem;">Cherry blossoms in Washington, D.C. — March 2024</figcaption>
         </figure>

@@ -37,6 +37,8 @@
         @media (max-width: 520px) {
             .feature-split .feature-card-grid { grid-template-columns: minmax(0, 1fr); }
         }
+        #where-joy-finds-us { border-top: 1px solid #deded4; padding-top: 30px; }
+        #where-joy-finds-us video { display: block; width: 100%; height: auto; border-radius: 6px; }
     </style>
 </head>
 <body>
@@ -114,6 +116,20 @@
                 </a>
                 <figcaption>The Oculus, New York City — February 2020.</figcaption>
             </figure>
+        </div>
+        <div class="feature-split featured-essay" id="where-joy-finds-us">
+            <div class="feature-copy">
+                <h3>Where Joy Finds Us</h3>
+                <p>A narrated photographic slideshow about finding joy in ordinary moments.</p>
+            </div>
+            <div class="feature-photo">
+                <video id="where-joy-finds-us-video" controls playsinline preload="none"
+                       width="960" height="540" aria-label="Where Joy Finds Us video"
+                       poster="images/where-joy-finds-us-poster.jpg">
+                    <source src="images/where-joy-finds-us.mp4" type="video/mp4">
+                    <a href="images/where-joy-finds-us.mp4">Watch Where Joy Finds Us</a>
+                </video>
+            </div>
         </div>
     </section>
     <section class="library-section" id="photography">

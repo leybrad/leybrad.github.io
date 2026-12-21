@@ -1331,3 +1331,41 @@ main.book-page {
 
 
 
+
+/* Book invitation in the site footer */
+footer .book-footer-link {
+    display: block;
+    width: min(100%, 32rem);
+    margin: 0 auto 1.25rem;
+    padding: .5rem;
+    text-align: center;
+    text-decoration: none;
+    color: var(--white);
+}
+
+footer .book-footer-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto .85rem;
+}
+
+footer .book-footer-link span {
+    display: inline-block;
+    padding: .55rem 1.2rem;
+    border: 1px solid var(--white);
+    border-radius: 4px;
+    background: var(--white);
+    color: var(--heading);
+    font-weight: 600;
+}
+
+footer .book-footer-link:hover span {
+    background: var(--light);
+    text-decoration: underline;
+}
+
+footer .book-footer-link:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 3px;
+}

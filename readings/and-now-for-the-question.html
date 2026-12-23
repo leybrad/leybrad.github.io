@@ -15,6 +15,11 @@
         .question-manuscript { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
         .question-scan a { display: block; }
         .question-scan a:focus-visible, .question-scan a:hover { outline: 2px solid #46665b; outline-offset: 4px; }
+        .question-postscript { margin: 25px 0 0; padding: 18px 24px; background: var(--light); border-left: 3px solid var(--accent); font-family: Georgia, serif; font-style: italic; font-size: 21px; color: var(--heading); }
+        .question-postscript p { margin: 0 0 .85rem; }
+        .question-postscript p:last-child { margin-bottom: 0; }
+        .question-postscript strong { font-size: 1.65em; line-height: 1.15; }
+        @media (max-width: 600px) { .question-postscript { font-size: 18px; padding: 15px 18px; } }
         .question-divider { border: 0; border-top: 1px solid #c9c9c9; margin: 2rem 0; }
         @media (max-width: 600px) { .question-intro, .question-manuscript { grid-template-columns: minmax(0, 1fr); } .question-photo { max-width: 22rem; margin-inline: auto; } }
     </style>
@@ -64,9 +69,11 @@
         <hr class="question-divider">
         <section aria-labelledby="postscript-title">
             <h3 id="postscript-title">A Postscript — December 2026</h3>
-            <p>I was 21 when I wrote this. I am 63 as I rediscover it. How many years have passed?</p>
-            <p><strong>42.</strong></p>
-            <p>Apparently, I was asking the wrong question all along.</p>
+            <div class="question-postscript">
+                <p>I was 21 when I wrote this. I am 63 as I rediscover it. How many years have passed?</p>
+                <p><strong>42.</strong></p>
+                <p>Apparently, I was asking the wrong question all along.</p>
+            </div>
         </section>
         <hr class="question-divider">
         <section aria-labelledby="manuscript-title">

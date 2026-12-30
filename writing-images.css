@@ -1,0 +1,68 @@
+/* Photographs shared by the Writing cards and their category introductions. */
+.writing-card-heading {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    width: 100%;
+    min-height: 60px;
+    margin-bottom: 12px;
+}
+.writing-card-heading h3 {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+.writing-card-image {
+    display: block;
+    flex: 0 0 80px;
+    border-radius: 4px;
+}
+.writing-card-image img {
+    display: block;
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+.writing-card-image:hover,
+.writing-card-image:focus-visible,
+.writing-category-photo a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+.writing-category .category-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 18rem);
+    gap: 28px;
+    align-items: center;
+}
+.category-intro-copy { min-width: 0; }
+.category-intro-copy > p:first-child { margin-top: 0; }
+.writing-category-photo {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+}
+.writing-category-photo a { display: block; }
+.writing-category-photo img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 340px;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+.writing-category-photo figcaption {
+    margin-top: .65rem;
+    font-size: .875rem;
+    line-height: 1.5;
+    color: var(--accent);
+}
+@media (max-width: 600px) {
+    .writing-category .category-intro {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+    .writing-category-photo { max-width: 22rem; margin-inline: auto; }
+}
